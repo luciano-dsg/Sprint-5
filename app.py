@@ -3,6 +3,7 @@ import plotly.express as px
 import streamlit as st
 
 st.header('Análise de anúncios de venda de carros')
+st.write('Explore a distribuição de quilometragem e a relação com o preço dos anúncios.')
 car_data = pd.read_csv('vehicles.csv') # lendo os dados
 hist_button = st.checkbox('Criar histograma') # criar um botão
 if hist_button: # se o botão for clicado
